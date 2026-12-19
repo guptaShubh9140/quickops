@@ -1,5 +1,7 @@
 # QuickOps · Ops queue
 
+**[Open the live QuickOps application](https://quickops-production.up.railway.app)**
+
 AI-assisted reference implementation. Generative AI produced the code, tests and documentation. The assessment prohibits this assistance, so this project does not qualify for submission under its rules. Approximate time spent was six minutes of assistant session time. No known functional requirements remain incomplete.
 
 ## Run locally
